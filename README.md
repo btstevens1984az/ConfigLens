@@ -6,7 +6,7 @@ Perfect for reviewing proposed nginx changes, Ansible playbook edits, or any tex
 
 ## Screenshots
 
-![Side-by-side config diff with sample nginx change](media/compare.png) |
+![Side-by-side config diff with sample nginx change](media/compare.png)
 
 ## What it does
 
